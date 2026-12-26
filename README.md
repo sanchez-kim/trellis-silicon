@@ -251,6 +251,8 @@ All hardcoded `.cuda()` calls are patched to use the active device.
 
 ## Performance
 
+The development notes cover [the Apple Silicon port](https://automatone.win/blog/running-trellis-2-on-apple-silicon-porting), [five bottlenecks I misidentified](https://automatone.win/blog/running-trellis-2-on-apple-silicon-measuring), and [the optimizations that worked](https://automatone.win/blog/running-trellis-2-on-apple-silicon-wins). Before comparing the early timings, read [the corrections and the rerun on a single backend](https://automatone.win/blog/running-trellis-2-on-apple-silicon-corrections).
+
 This project ran a measurement-first optimization campaign on top of the base port. The adopted wins:
 
 | Optimization | Effect | Notes |
